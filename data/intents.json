@@ -1,0 +1,80 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "what's up"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! What can I help you with?",
+        "Hey! I'm here to help with any questions you have."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "talk to you soon",
+        "I am leaving"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Feel free to come back anytime.",
+        "Bye! If you need more help, just ask."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "I appreciate it",
+        "thank you very much"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime. Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track my package",
+        "order status",
+        "has my shipment arrived",
+        "when will my delivery come"
+      ],
+      "responses": [
+        "I can help with order status. Can you give me your order number?",
+        "Please provide your order number so I can check the shipment status.",
+        "I will look up your order. What is the order ID?"
+      ]
+    },
+    {
+      "tag": "product_help",
+      "patterns": [
+        "tell me about your product",
+        "what does this do",
+        "how does this work",
+        "product details",
+        "can you explain the product"
+      ],
+      "responses": [
+        "This product helps solve problems with fast responses and intent detection.",
+        "It's built to recognize intent and return a relevant answer quickly.",
+        "I can explain the product features and capabilities if you ask."
+      ]
+    }
+  ]
+}
